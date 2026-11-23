@@ -1,7 +1,8 @@
 #pragma once
 #include "raylib.h"
-#include <vector>
-#include <GameObject/GameObject.h>
+#include "vector"
+#include "GameObject/GameObject.h"
+#include "Entities/Player/Player.h"
 
 class Game {
 public:
@@ -12,5 +13,6 @@ private:
 	void Update(float deltatime);
 	void Draw() const;
 
+	Player* player;
 	std::vector<GameObject*> gameObjects;
 };
