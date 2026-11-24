@@ -3,6 +3,7 @@
 #include "vector"
 #include "GameObject/GameObject.h"
 #include "Entities/Player/Player.h"
+#include "Systems/EnemySpawner/EnemySpawner.h"
 
 class Game {
 public:
@@ -15,4 +16,5 @@ private:
 
 	Player* player;
 	std::vector<GameObject*> gameObjects;
+	EnemySpawner* enemySpawner{ nullptr };
 };

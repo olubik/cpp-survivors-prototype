@@ -35,11 +35,13 @@ void Game::Initialize() {
 
 	gameObjects.push_back(player);
 
-	Enemy* enemy = new Enemy({ 0.0f, 0.0f }, player);
-	gameObjects.push_back(enemy);
+
+	enemySpawner = new EnemySpawner{ gameObjects, player };
 }
 
 void Game::Update(float deltaTime) {
+	enemySpawner->Update(deltaTime);
+
 	for (GameObject* obj : gameObjects) {
 		obj->Update(deltaTime);
 	}
@@ -52,6 +54,7 @@ void Game::Draw() const {
 }
 
 Game::~Game() {
+	delete enemySpawner;
 	for (GameObject* obj : gameObjects) {
 		delete obj;
 	}
