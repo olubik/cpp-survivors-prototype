@@ -1,0 +1,160 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{E9C7FDCE-D52A-8D73-7EB0-C5296AF258F6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Entities">
+      <UniqueIdentifier>{BDD66C1A-2943-2815-F236-C0725E624A7D}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Entities\Enemy">
+      <UniqueIdentifier>{AA4EB5B1-165C-E397-9F42-DF820B4FAF4E}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Entities\Player">
+      <UniqueIdentifier>{39B1E101-256C-D1AD-CE23-4AF8BABD1B3E}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Entities\Projectile">
+      <UniqueIdentifier>{1D5A66B4-09AB-51F6-320F-40B81EBFE45F}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Game">
+      <UniqueIdentifier>{323BAF0A-9E51-ADA0-E7C8-38C2531E7E28}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\GameObject">
+      <UniqueIdentifier>{C91E4086-3556-881D-3E60-EC40AA16AF16}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Input">
+      <UniqueIdentifier>{A802C260-94E6-82B6-FD46-7D09E9496D38}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Systems">
+      <UniqueIdentifier>{F0F6F1B4-DC85-7B7E-85A4-8F7971128C24}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Systems\EnemySpawner">
+      <UniqueIdentifier>{DD6ACFA7-49D9-2427-92C2-DF26FE6F1AC3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Systems\ObjectManager">
+      <UniqueIdentifier>{913C70D5-7D78-733F-E68A-8B36D2E51B5A}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\UI">
+      <UniqueIdentifier>{76FE7C37-E289-EAFB-EB9A-6DF057A546FC}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\UI\HealthBar">
+      <UniqueIdentifier>{B0E4221D-1CA7-56A7-6557-E533D1582F85}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{21EB8090-0D4E-1035-B6D3-48EBA215DCB7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\Entities">
+      <UniqueIdentifier>{F5187793-6185-328E-2A79-CAEB96A454F6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\Entities\Enemy">
+      <UniqueIdentifier>{E25AA6A4-4E68-D48A-D74E-D075435BA041}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\Entities\Player">
+      <UniqueIdentifier>{7144F452-5DFF-E3FE-06B7-5C49F2502E8F}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\Entities\Projectile">
+      <UniqueIdentifier>{55C97FA6-411A-6BE8-6A7E-59AA562EFE51}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\Game">
+      <UniqueIdentifier>{6A21415D-D637-3FF3-1FAF-CA148B04107B}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\GameObject">
+      <UniqueIdentifier>{01CFE36A-6D06-2C02-7610-9025E2C652FB}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\Input">
+      <UniqueIdentifier>{E0AF9005-CC93-515B-35F4-4BAE21F73BDD}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\Systems">
+      <UniqueIdentifier>{28D220C8-1461-AA91-BD7F-BE8CA9EDBA37}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\Systems\EnemySpawner">
+      <UniqueIdentifier>{15C116DD-812F-6C5C-CA18-275C36C661F8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\Systems\ObjectManager">
+      <UniqueIdentifier>{C959A2B3-B595-A51D-1EA8-BD140A034E38}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\UI">
+      <UniqueIdentifier>{AEF66F41-1A82-DD05-2393-60FA8F9D3906}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\UI\HealthBar">
+      <UniqueIdentifier>{E88273B9-5445-A743-9DF5-35D009F77F21}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Windows Resource Files">
+      <UniqueIdentifier>{6B659E97-575F-C7E9-40CC-5DFA2C652D56}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="src\Entities\Enemy\Enemy.h">
+      <Filter>Header Files\Entities\Enemy</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Entities\Player\Player.h">
+      <Filter>Header Files\Entities\Player</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Entities\Projectile\Projectile.h">
+      <Filter>Header Files\Entities\Projectile</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Game\Game.h">
+      <Filter>Header Files\Game</Filter>
+    </ClInclude>
+    <ClInclude Include="src\GameObject\GameObject.h">
+      <Filter>Header Files\GameObject</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Input\Input.h">
+      <Filter>Header Files\Input</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Systems\EnemySpawner\EnemySpawner.h">
+      <Filter>Header Files\Systems\EnemySpawner</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Systems\ObjectManager\ObjectManager.h">
+      <Filter>Header Files\Systems\ObjectManager</Filter>
+    </ClInclude>
+    <ClInclude Include="src\UI\HealthBar\HealthBar.h">
+      <Filter>Header Files\UI\HealthBar</Filter>
+    </ClInclude>
+    <ClInclude Include="src\resource_dir.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="src\Entities\Enemy\Enemy.cpp">
+      <Filter>Source Files\Entities\Enemy</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Entities\Player\Player.cpp">
+      <Filter>Source Files\Entities\Player</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Entities\Projectile\Projectile.cpp">
+      <Filter>Source Files\Entities\Projectile</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Game\Game.cpp">
+      <Filter>Source Files\Game</Filter>
+    </ClCompile>
+    <ClCompile Include="src\GameObject\GameObject.cpp">
+      <Filter>Source Files\GameObject</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Input\Input.cpp">
+      <Filter>Source Files\Input</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Systems\EnemySpawner\EnemySpawner.cpp">
+      <Filter>Source Files\Systems\EnemySpawner</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Systems\ObjectManager\ObjectManager.cpp">
+      <Filter>Source Files\Systems\ObjectManager</Filter>
+    </ClCompile>
+    <ClCompile Include="src\UI\HealthBar\HealthBar.cpp">
+      <Filter>Source Files\UI\HealthBar</Filter>
+    </ClCompile>
+    <ClCompile Include="src\main.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="src\icon.ico">
+      <Filter>Windows Resource Files</Filter>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="src\application.rc">
+      <Filter>Windows Resource Files</Filter>
+    </ResourceCompile>
+  </ItemGroup>
+</Project>

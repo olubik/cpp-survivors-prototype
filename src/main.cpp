@@ -8,7 +8,7 @@ int main ()
 {
 	SetConfigFlags(FLAG_VSYNC_HINT | FLAG_WINDOW_HIGHDPI | FLAG_WINDOW_RESIZABLE);
 
-	InitWindow(800, 600, "Vampire Survivors");
+	InitWindow(800, 600, "Survivors Prototype");
 
 	SearchAndSetResourceDir("resources");
 

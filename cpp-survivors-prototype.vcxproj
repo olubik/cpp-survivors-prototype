@@ -27,10 +27,10 @@
     </ProjectConfiguration>
   </ItemGroup>
   <PropertyGroup Label="Globals">
-    <ProjectGuid>{DCE15A60-C8DA-79B2-F10C-5F37DD6459BE}</ProjectGuid>
+    <ProjectGuid>{9BB6AC29-07EE-F4C0-10F8-58E47CAE1BBA}</ProjectGuid>
     <IgnoreWarnCompileDuplicatedFilename>true</IgnoreWarnCompileDuplicatedFilename>
     <Keyword>Win32Proj</Keyword>
-    <RootNamespace>vampireSurvivors</RootNamespace>
+    <RootNamespace>cpp-survivors-prototype</RootNamespace>
   </PropertyGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
@@ -99,43 +99,43 @@
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
     <LinkIncremental>true</LinkIncremental>
     <OutDir>$(ProjectDir)bin\Debug\</OutDir>
-    <IntDir>$(ProjectDir)obj\x64\Debug\vampireSurvivors\</IntDir>
-    <TargetName>vampireSurvivors</TargetName>
+    <IntDir>$(ProjectDir)obj\x64\Debug\cpp-survivors-prototype\</IntDir>
+    <TargetName>cpp-survivors-prototype</TargetName>
     <TargetExt>.exe</TargetExt>
   </PropertyGroup>
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
     <LinkIncremental>true</LinkIncremental>
     <OutDir>$(ProjectDir)bin\Debug\</OutDir>
-    <IntDir>$(ProjectDir)obj\x86\Debug\vampireSurvivors\</IntDir>
-    <TargetName>vampireSurvivors</TargetName>
+    <IntDir>$(ProjectDir)obj\x86\Debug\cpp-survivors-prototype\</IntDir>
+    <TargetName>cpp-survivors-prototype</TargetName>
     <TargetExt>.exe</TargetExt>
   </PropertyGroup>
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|ARM64'">
     <LinkIncremental>true</LinkIncremental>
     <OutDir>$(ProjectDir)bin\Debug\</OutDir>
-    <IntDir>$(ProjectDir)obj\ARM64\Debug\vampireSurvivors\</IntDir>
-    <TargetName>vampireSurvivors</TargetName>
+    <IntDir>$(ProjectDir)obj\ARM64\Debug\cpp-survivors-prototype\</IntDir>
+    <TargetName>cpp-survivors-prototype</TargetName>
     <TargetExt>.exe</TargetExt>
   </PropertyGroup>
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
     <LinkIncremental>false</LinkIncremental>
     <OutDir>$(ProjectDir)bin\Release\</OutDir>
-    <IntDir>$(ProjectDir)obj\x64\Release\vampireSurvivors\</IntDir>
-    <TargetName>vampireSurvivors</TargetName>
+    <IntDir>$(ProjectDir)obj\x64\Release\cpp-survivors-prototype\</IntDir>
+    <TargetName>cpp-survivors-prototype</TargetName>
     <TargetExt>.exe</TargetExt>
   </PropertyGroup>
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
     <LinkIncremental>false</LinkIncremental>
     <OutDir>$(ProjectDir)bin\Release\</OutDir>
-    <IntDir>$(ProjectDir)obj\x86\Release\vampireSurvivors\</IntDir>
-    <TargetName>vampireSurvivors</TargetName>
+    <IntDir>$(ProjectDir)obj\x86\Release\cpp-survivors-prototype\</IntDir>
+    <TargetName>cpp-survivors-prototype</TargetName>
     <TargetExt>.exe</TargetExt>
   </PropertyGroup>
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|ARM64'">
     <LinkIncremental>false</LinkIncremental>
     <OutDir>$(ProjectDir)bin\Release\</OutDir>
-    <IntDir>$(ProjectDir)obj\ARM64\Release\vampireSurvivors\</IntDir>
-    <TargetName>vampireSurvivors</TargetName>
+    <IntDir>$(ProjectDir)obj\ARM64\Release\cpp-survivors-prototype\</IntDir>
+    <TargetName>cpp-survivors-prototype</TargetName>
     <TargetExt>.exe</TargetExt>
   </PropertyGroup>
   <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
@@ -307,10 +307,10 @@
     <ClInclude Include="src\Game\Game.h" />
     <ClInclude Include="src\GameObject\GameObject.h" />
     <ClInclude Include="src\Input\Input.h" />
-    <ClInclude Include="src\resource_dir.h" />
     <ClInclude Include="src\Systems\EnemySpawner\EnemySpawner.h" />
     <ClInclude Include="src\Systems\ObjectManager\ObjectManager.h" />
     <ClInclude Include="src\UI\HealthBar\HealthBar.h" />
+    <ClInclude Include="src\resource_dir.h" />
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="src\Entities\Enemy\Enemy.cpp" />
@@ -319,10 +319,10 @@
     <ClCompile Include="src\Game\Game.cpp" />
     <ClCompile Include="src\GameObject\GameObject.cpp" />
     <ClCompile Include="src\Input\Input.cpp" />
-    <ClCompile Include="src\main.cpp" />
     <ClCompile Include="src\Systems\EnemySpawner\EnemySpawner.cpp" />
     <ClCompile Include="src\Systems\ObjectManager\ObjectManager.cpp" />
     <ClCompile Include="src\UI\HealthBar\HealthBar.cpp" />
+    <ClCompile Include="src\main.cpp" />
   </ItemGroup>
   <ItemGroup>
     <None Include="src\icon.ico" />

@@ -6,9 +6,9 @@
     <Platform Name="Win32" />
     <Platform Name="x64" />
   </Configurations>
-  <Project Path="raylib.vcxproj" Id="8898EA18-743A-15EF-5DF5-284349369C3F">
-  </Project>
-  <Project Path="vampireSurvivors.vcxproj" Id="DCE15A60-C8DA-79B2-F10C-5F37DD6459BE" DefaultStartup="true">
+  <Project Path="cpp-survivors-prototype.vcxproj" Id="9BB6AC29-07EE-F4C0-10F8-58E47CAE1BBA" DefaultStartup="true">
     <BuildDependency Project="raylib.vcxproj" />
+  </Project>
+  <Project Path="raylib.vcxproj" Id="8898EA18-743A-15EF-5DF5-284349369C3F">
   </Project>
 </Solution>
