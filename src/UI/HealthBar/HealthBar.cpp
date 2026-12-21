@@ -1,6 +1,6 @@
 #include "HealthBar.h"
 
-HealthBar::HealthBar(float maxHp, float radius) : maxHp{ maxHp }, radius{ radius }, width{ radius * 2 }, height{ radius / 2 } {
+HealthBar::HealthBar(float maxHp, float radius, HealthBarType type) : maxHp{ maxHp }, radius{ radius }, width{ radius * 2 }, height{ radius / 2 }, healthBarType{type} {
 }
 
 void HealthBar::Draw(Vector2 position, float hp) const {
@@ -17,7 +17,7 @@ void HealthBar::Draw(Vector2 position, float hp) const {
 }
 
 Color HealthBar::SelectColor(float hpPerc) const {
-	if (hpPerc <= 0.25f) return RED;
-	if (hpPerc <= 0.5f) return ORANGE;
-	return GREEN;
+	if (hpPerc <= 0.25f) return healthBarType == HealthBarType::Player ? RED : Color{ 105, 20, 25, 255 };
+	if (hpPerc <= 0.5f) return healthBarType == HealthBarType::Player ? ORANGE : Color{ 150, 30, 40, 255 };
+	return healthBarType == HealthBarType::Player ? GREEN : Color{230, 40, 55, 255};
 }

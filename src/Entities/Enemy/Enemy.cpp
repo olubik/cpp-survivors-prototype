@@ -5,6 +5,7 @@ Enemy::Enemy(Vector2 position, Player* player) : GameObject{ position }, player{
 }
 
 void Enemy::Update(float deltaTime) {
+	if (!alive) return;
 	attackTimer += deltaTime;
 	Vector2 playerPos = player->GetPosition();
 
@@ -24,8 +25,20 @@ void Enemy::Update(float deltaTime) {
 
 void Enemy::Draw() const {
 	DrawCircleV(position, radius, RED);
+	healthBar.Draw(position, hp);
 }
 
 void Enemy::Attack() {
 	player->TakeDamage(damage);
+}
+
+void Enemy::TakeDamage(float damage) {
+	hp -= damage;
+	if (hp <= 0.0f) {
+		Destroy();
+	}
+}
+
+float Enemy::GetRadius() const {
+	return radius;
 }

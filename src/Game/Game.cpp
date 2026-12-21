@@ -36,7 +36,7 @@ void Game::Initialize() {
 	const float centerX{ static_cast<float>(GetScreenWidth()) / 2.0f };
 	const float centerY{ static_cast<float>(GetScreenHeight()) / 2.0f };
 
-	player = objects.Spawn<Player>(Vector2{ centerX, centerY });
+	player = objects.Spawn<Player>(Vector2{ centerX, centerY }, objects);
 	enemySpawner = std::make_unique<EnemySpawner>(objects, *player);
 
 	objects.Update(0.0f);
@@ -52,8 +52,8 @@ void Game::Draw() const {
 }
 
 void Game::DrawGameOver() const {
-	DrawText("GAME OVER", GetScreenWidth() / 2 - MeasureText("GAME OVER", 40) / 2, GetScreenHeight() / 2 - 20, 40, RED);
-	DrawText("Press R to Restart", GetScreenWidth() / 2 - MeasureText("GAME OVER", 40 - 20 / 2) / 2, GetScreenHeight() / 2 + 30, 20, WHITE);
+	DrawText("GAME OVER", GetScreenWidth() / 2 - MeasureText("GAME OVER", 40) / 2, GetScreenHeight() / 2 - 20, 40, Color{ 110, 20, 25, 255 });
+	DrawText("Press R to Restart", GetScreenWidth() / 2 - MeasureText("GAME OVER", 40 - 20 / 2) / 2, GetScreenHeight() / 2 + 30, 20, Color{ 200, 200, 200, 255 });
 }
 
 void Game::Restart() {

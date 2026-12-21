@@ -5,9 +5,11 @@
 
 class HealthBar {
 public:
-	HealthBar(float maxHp, float radius);
+	enum class HealthBarType { Player, Enemy };
+	HealthBar(float maxHp, float radius, HealthBarType type);
 	void Draw(Vector2 position, float hp) const;
 private:
+	const HealthBarType healthBarType;
 	const float maxHp;
 	const float radius;
 	const float yOffset{ 5.0f };
