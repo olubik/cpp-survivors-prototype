@@ -13,7 +13,7 @@ void EnemySpawner::Update(float deltaTime) {
 }
 
 void EnemySpawner::SpawnEnemy() {
-	objects.Spawn<Enemy>(GetRandomPosition(), &player);
+	objects.Spawn<Enemy>(GetRandomPosition(), player);
 }
 
 Vector2 EnemySpawner::GetRandomPosition() {

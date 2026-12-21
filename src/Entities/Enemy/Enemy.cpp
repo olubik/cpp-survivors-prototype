@@ -1,15 +1,15 @@
 #include "Enemy.h"
 
-Enemy::Enemy(Vector2 position, Player* player) : GameObject{ position }, player{ player } {
+Enemy::Enemy(Vector2 position, Player& player) : GameObject{ position }, player{ player } {
 
 }
 
 void Enemy::Update(float deltaTime) {
 	if (!alive) return;
 	attackTimer += deltaTime;
-	Vector2 playerPos = player->GetPosition();
+	Vector2 playerPos = player.GetPosition();
 
-	if (CheckCollisionCircles(position, radius, playerPos, player->GetRadius())) {
+	if (CheckCollisionCircles(position, radius, playerPos, player.GetRadius())) {
 		if (attackTimer>= attackCooldown) {
 			Attack();
 			attackTimer = 0.0f;
@@ -29,11 +29,11 @@ void Enemy::Draw() const {
 }
 
 void Enemy::Attack() {
-	player->TakeDamage(damage);
+	player.TakeDamage(damage);
 }
 
-void Enemy::TakeDamage(float damage) {
-	hp -= damage;
+void Enemy::TakeDamage(float amount) {
+	hp -= amount;
 	if (hp <= 0.0f) {
 		Destroy();
 	}
