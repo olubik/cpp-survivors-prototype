@@ -308,6 +308,7 @@
     <ClInclude Include="src\Input\Input.h" />
     <ClInclude Include="src\resource_dir.h" />
     <ClInclude Include="src\Systems\EnemySpawner\EnemySpawner.h" />
+    <ClInclude Include="src\Systems\ObjectManager\ObjectManager.h" />
     <ClInclude Include="src\UI\HealthBar\HealthBar.h" />
   </ItemGroup>
   <ItemGroup>
@@ -318,6 +319,7 @@
     <ClCompile Include="src\Input\Input.cpp" />
     <ClCompile Include="src\main.cpp" />
     <ClCompile Include="src\Systems\EnemySpawner\EnemySpawner.cpp" />
+    <ClCompile Include="src\Systems\ObjectManager\ObjectManager.cpp" />
     <ClCompile Include="src\UI\HealthBar\HealthBar.cpp" />
   </ItemGroup>
   <ItemGroup>

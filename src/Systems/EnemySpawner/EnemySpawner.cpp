@@ -1,6 +1,6 @@
 #include "Systems/EnemySpawner/EnemySpawner.h"
 
-EnemySpawner::EnemySpawner(std::vector<GameObject*>& gameObjects, Player* player) : gameObjects{gameObjects}, player{player}
+EnemySpawner::EnemySpawner(ObjectManager& objects, Player& player) : objects{objects}, player{player}
 {}
 
 void EnemySpawner::Update(float deltaTime) {
@@ -13,8 +13,7 @@ void EnemySpawner::Update(float deltaTime) {
 }
 
 void EnemySpawner::SpawnEnemy() {
-	Enemy* enemy = new Enemy(GetRandomPosition(), player);
-	gameObjects.push_back(enemy);
+	objects.Spawn<Enemy>(GetRandomPosition(), &player);
 }
 
 Vector2 EnemySpawner::GetRandomPosition() {
@@ -28,7 +27,7 @@ Vector2 EnemySpawner::GetRandomPosition() {
 		return { (float)GetRandomValue(0, GetScreenWidth()), GetScreenHeight() + offset};
 	case 2:
 		return { -offset, (float)GetRandomValue(0, GetScreenHeight())};
-	case 3:
+	default:
 		return { GetScreenWidth()  + offset, (float)GetRandomValue(0, GetScreenHeight())};
 	}
 }

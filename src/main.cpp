@@ -2,7 +2,7 @@
 
 #include "resource_dir.h"
 
-#include "Game/game.h"
+#include "Game/Game.h"
 
 int main ()
 {

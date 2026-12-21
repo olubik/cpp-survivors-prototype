@@ -6,17 +6,19 @@
 #include "Entities/Player/Player.h"
 #include "Entities/Enemy/Enemy.h"
 
+#include "Systems/ObjectManager/ObjectManager.h"
+
 class EnemySpawner {
 public:
-	EnemySpawner(std::vector<GameObject*>& gameObjects, Player* player);
+	EnemySpawner(ObjectManager& objects, Player& player);
 	void Update(float deltaTime);
 
 private:
 	void SpawnEnemy();
 	Vector2 GetRandomPosition();
 
-	std::vector<GameObject*>& gameObjects;
-	Player* player;
+	ObjectManager& objects;
+	Player& player;
 
 	const float spawnCooldown{ 1.0f };
 	float spawnTimer{ 0.0f };

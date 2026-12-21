@@ -1,61 +1,66 @@
 #include "Game.h"
 #include "Entities/Player/Player.h"
-#include "Entities/Enemy/Enemy.h"
+
+Game::Game() {
+	Initialize();
+}
 
 void Game::Run() {
-	Initialize();
-
 	while (!WindowShouldClose())
 	{
-		if (player->IsDead()) {
-			BeginDrawing();
-			ClearBackground(BLACK);
-
-			DrawText("GAME OVER", GetScreenWidth() / 2 - MeasureText("GAME OVER", 40) / 2, GetScreenHeight() / 2 - 20, 40, RED);
-
-			EndDrawing();
-			continue;
+		if (state == State::GameOver) {
+			if (IsKeyPressed(KEY_R)) {
+				Restart();
+			}
 		}
-		float deltaTime = GetFrameTime();
-
-		Update(deltaTime);
-
+		else {
+			Update(GetFrameTime());
+			if (player->IsDead()) {
+				state = State::GameOver;
+			}
+		}
 
 		BeginDrawing();
 		ClearBackground(BLACK);
 
 		Draw();
+		if (state == State::GameOver) {
+			DrawGameOver();
+		}
 
 		EndDrawing();
 	}
 }
 
 void Game::Initialize() {
-	player = new Player({ 400.0f, 300.0f });
+	const float centerX{ static_cast<float>(GetScreenWidth()) / 2.0f };
+	const float centerY{ static_cast<float>(GetScreenHeight()) / 2.0f };
 
-	gameObjects.push_back(player);
+	player = objects.Spawn<Player>(Vector2{ centerX, centerY });
+	enemySpawner = std::make_unique<EnemySpawner>(objects, *player);
 
-
-	enemySpawner = new EnemySpawner{ gameObjects, player };
+	objects.Update(0.0f);
 }
 
 void Game::Update(float deltaTime) {
 	enemySpawner->Update(deltaTime);
-
-	for (GameObject* obj : gameObjects) {
-		obj->Update(deltaTime);
-	}
+	objects.Update(deltaTime);
 }
 
 void Game::Draw() const {
-	for (GameObject* obj : gameObjects) {
-		obj->Draw();
-	}
+	objects.Draw();
 }
 
-Game::~Game() {
-	delete enemySpawner;
-	for (GameObject* obj : gameObjects) {
-		delete obj;
-	}
+void Game::DrawGameOver() const {
+	DrawText("GAME OVER", GetScreenWidth() / 2 - MeasureText("GAME OVER", 40) / 2, GetScreenHeight() / 2 - 20, 40, RED);
+	DrawText("Press R to Restart", GetScreenWidth() / 2 - MeasureText("GAME OVER", 40 - 20 / 2) / 2, GetScreenHeight() / 2 + 30, 20, WHITE);
+}
+
+void Game::Restart() {
+	enemySpawner.reset();
+	objects.Clear();
+	player = nullptr;
+
+	Initialize();
+	state = State::Playing;
 }
